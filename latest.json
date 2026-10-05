@@ -1,11 +1,11 @@
 {
-  "version": "1.1.7",
-  "download_url": "https://github.com/william62185/Bmanager_updates/releases/download/v1.1.7/BuildingManager-1.1.7.zip",
-  "url": "https://github.com/william62185/Bmanager_updates/releases/download/v1.1.7/BuildingManager-1.1.7.zip",
-  "checksum": "sha256:23aae68595308e0f87a4fb32050317779aab63b69a2a1fca64b1ad1466f8f2ec",
-  "size_mb": 65.89,
-  "release_date": "2026-05-04",
-  "release_notes": "Seguridad reforzada y flujo de licencia mejorado",
+  "version": "1.1.8",
+  "download_url": "https://github.com/william62185/Bmanager_updates/releases/download/1.1.8/BuildingManager-1.1.8.zip",
+  "url": "https://github.com/william62185/Bmanager_updates/releases/download/1.1.8/BuildingManager-1.1.8.zip",
+  "checksum": "sha256:82efd0008bdd1a7c97ca51c1a05cae047a4f8cc86bc7cef3a7e897a739f822ac",
+  "size_mb": 66.34,
+  "release_date": "2026-10-05",
+  "release_notes": "Soporte para gestionar múltiples edificios desde un selector rápido en el menú lateral. Corrección en el cálculo del monto en mora (ahora refleja la deuda real, descontando pagos ya realizados). Mejoras de rendimiento al abrir el módulo de Administración. Ajustes visuales: orden de pestañas en Ingresos y Gastos, ícono de Administración, y navegación directa al detalle del apartamento desde el reporte de Ocupación y Vacancia.",
   "min_version": "1.0.0",
   "critical": false,
   "changelog_url": "https://github.com/william62185/Bmanager_updates/blob/main/CHANGELOG.md"
