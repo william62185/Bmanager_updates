@@ -1,11 +1,11 @@
 {
-  "version": "1.1.8",
-  "download_url": "https://github.com/william62185/Bmanager_updates/releases/download/1.1.8/BuildingManager-1.1.8.zip",
-  "url": "https://github.com/william62185/Bmanager_updates/releases/download/1.1.8/BuildingManager-1.1.8.zip",
-  "checksum": "sha256:82efd0008bdd1a7c97ca51c1a05cae047a4f8cc86bc7cef3a7e897a739f822ac",
-  "size_mb": 66.34,
-  "release_date": "2026-10-05",
-  "release_notes": "Soporte para gestionar múltiples edificios desde un selector rápido en el menú lateral. Corrección en el cálculo del monto en mora (ahora refleja la deuda real, descontando pagos ya realizados). Mejoras de rendimiento al abrir el módulo de Administración. Ajustes visuales: orden de pestañas en Ingresos y Gastos, ícono de Administración, y navegación directa al detalle del apartamento desde el reporte de Ocupación y Vacancia.",
+  "version": "1.1.9",
+  "download_url": "https://github.com/william62185/Bmanager_updates/releases/download/1.1.9/BuildingManager-1.1.9.zip",
+  "url": "https://github.com/william62185/Bmanager_updates/releases/download/1.1.9/BuildingManager-1.1.9.zip",
+  "checksum": "sha256:72b66d0013891c6a4ea7a2179d97567bf5753a564f01eadbce6f7285b0c84a25",
+  "size_mb": 46.01,
+  "release_date": "2026-10-11",
+  "release_notes": "Corrección en el monto de mora del dashboard y los reportes: los pagos se descontaban dos veces y la mora aparecía menor a la real. Nueva columna \"Total mora\" en la lista de inquilinos. En Ingresos, al registrar un pago ahora se ven el saldo en mora del inquilino y el saldo que queda después del pago. Mensaje más claro cuando un edificio aún no tiene inquilinos.",
   "min_version": "1.0.0",
   "critical": false,
   "changelog_url": "https://github.com/william62185/Bmanager_updates/blob/main/CHANGELOG.md"
