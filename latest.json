@@ -1,11 +1,11 @@
 {
-  "version": "1.1.9",
-  "download_url": "https://github.com/william62185/Bmanager_updates/releases/download/1.1.9/BuildingManager-1.1.9.zip",
-  "url": "https://github.com/william62185/Bmanager_updates/releases/download/1.1.9/BuildingManager-1.1.9.zip",
-  "checksum": "sha256:72b66d0013891c6a4ea7a2179d97567bf5753a564f01eadbce6f7285b0c84a25",
-  "size_mb": 46.01,
-  "release_date": "2026-10-11",
-  "release_notes": "Corrección en el monto de mora del dashboard y los reportes: los pagos se descontaban dos veces y la mora aparecía menor a la real. Nueva columna \"Total mora\" en la lista de inquilinos. En Ingresos, al registrar un pago ahora se ven el saldo en mora del inquilino y el saldo que queda después del pago. Mensaje más claro cuando un edificio aún no tiene inquilinos.",
+  "version": "1.2.0",
+  "download_url": "https://github.com/william62185/Bmanager_updates/releases/download/1.2.0/BuildingManager-1.2.0.zip",
+  "url": "https://github.com/william62185/Bmanager_updates/releases/download/1.2.0/BuildingManager-1.2.0.zip",
+  "checksum": "sha256:ee12b9b9dd003c0030c21e02897af5656c14259098c55bb0f048f71644d3fd18",
+  "size_mb": 46.05,
+  "release_date": "2026-10-27",
+  "release_notes": "Nuevo historial de inquilinos inactivos: al desactivar un inquilino se guarda un informe permanente (en la app y en PDF) con sus datos, la estadía, todos sus pagos y la deuda pendiente a la fecha de salida. Al reactivar se crea una estadía nueva sin pagos ni deuda anteriores, enlazada a su historial, que se consulta desde la ficha en \"Historial de estadías\". Si se registra un inquilino con la cédula de uno inactivo, la app ofrece vincularlo y precarga sus datos; ya no se permiten dos inquilinos activos con el mismo documento. La lista de Inactivos ahora se actualiza al instante, oculta las estadías ya reactivadas (casilla \"Mostrar estadías anteriores\") y la mora de un inactivo deja de crecer después de su salida. También: ficha PDF del inquilino, columna # y resumen de pisos/unidades en Apartamentos, buscador de inquilinos en reportes de pagos, tipo de licencia en Configuración y navegación más clara desde Estado de Ocupación.",
   "min_version": "1.0.0",
   "critical": false,
   "changelog_url": "https://github.com/william62185/Bmanager_updates/blob/main/CHANGELOG.md"
