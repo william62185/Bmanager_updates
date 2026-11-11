@@ -1,11 +1,11 @@
 {
-  "version": "1.2.0",
-  "download_url": "https://github.com/william62185/Bmanager_updates/releases/download/1.2.0/BuildingManager-1.2.0.zip",
-  "url": "https://github.com/william62185/Bmanager_updates/releases/download/1.2.0/BuildingManager-1.2.0.zip",
-  "checksum": "sha256:ee12b9b9dd003c0030c21e02897af5656c14259098c55bb0f048f71644d3fd18",
-  "size_mb": 46.05,
-  "release_date": "2026-10-27",
-  "release_notes": "Nuevo historial de inquilinos inactivos: al desactivar un inquilino se guarda un informe permanente (en la app y en PDF) con sus datos, la estadía, todos sus pagos y la deuda pendiente a la fecha de salida. Al reactivar se crea una estadía nueva sin pagos ni deuda anteriores, enlazada a su historial, que se consulta desde la ficha en \"Historial de estadías\". Si se registra un inquilino con la cédula de uno inactivo, la app ofrece vincularlo y precarga sus datos; ya no se permiten dos inquilinos activos con el mismo documento. La lista de Inactivos ahora se actualiza al instante, oculta las estadías ya reactivadas (casilla \"Mostrar estadías anteriores\") y la mora de un inactivo deja de crecer después de su salida. También: ficha PDF del inquilino, columna # y resumen de pisos/unidades en Apartamentos, buscador de inquilinos en reportes de pagos, tipo de licencia en Configuración y navegación más clara desde Estado de Ocupación.",
+  "version": "1.2.1",
+  "download_url": "https://github.com/william62185/Bmanager_updates/releases/download/1.2.1/BuildingManager-1.2.1.zip",
+  "url": "https://github.com/william62185/Bmanager_updates/releases/download/1.2.1/BuildingManager-1.2.1.zip",
+  "checksum": "sha256:64128a16d4a81609cb27421bd4e72159084b8fdcdf7d6c2b59bf12d9c4e7d0a0",
+  "size_mb": 46.07,
+  "release_date": "2026-11-11",
+  "release_notes": "Cambios de arriendo sin afectar la deuda vencida: ahora cada inquilino tiene un historial de arriendo con fecha de vigencia, y la mora de cada mes se calcula con el valor que regía en ese momento, así un aumento o una rebaja no cambia lo que ya se debía. El nuevo botón \"Cambiar arriendo\" (en el detalle del inquilino y en Apartamentos) muestra antes de guardar cómo quedan la deuda y el saldo a favor, y permite programar el cambio para un período futuro o deshacer el último. En apartamentos ocupados se aclara que el arriendo base solo aplica a futuros inquilinos. El detalle del inquilino muestra el saldo a favor y hasta qué fecha cubre el adelanto, el reporte de pagos pendientes usa el mismo cálculo de mora que el resto de la app y el informe de desactivación incluye los arriendos que tuvo el inquilino.",
   "min_version": "1.0.0",
   "critical": false,
   "changelog_url": "https://github.com/william62185/Bmanager_updates/blob/main/CHANGELOG.md"
