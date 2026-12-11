@@ -1,11 +1,11 @@
 {
-  "version": "1.2.1",
-  "download_url": "https://github.com/william62185/Bmanager_updates/releases/download/1.2.1/BuildingManager-1.2.1.zip",
-  "url": "https://github.com/william62185/Bmanager_updates/releases/download/1.2.1/BuildingManager-1.2.1.zip",
-  "checksum": "sha256:64128a16d4a81609cb27421bd4e72159084b8fdcdf7d6c2b59bf12d9c4e7d0a0",
-  "size_mb": 46.07,
-  "release_date": "2026-11-11",
-  "release_notes": "Cambios de arriendo sin afectar la deuda vencida: ahora cada inquilino tiene un historial de arriendo con fecha de vigencia, y la mora de cada mes se calcula con el valor que regía en ese momento, así un aumento o una rebaja no cambia lo que ya se debía. El nuevo botón \"Cambiar arriendo\" (en el detalle del inquilino y en Apartamentos) muestra antes de guardar cómo quedan la deuda y el saldo a favor, y permite programar el cambio para un período futuro o deshacer el último. En apartamentos ocupados se aclara que el arriendo base solo aplica a futuros inquilinos. El detalle del inquilino muestra el saldo a favor y hasta qué fecha cubre el adelanto, el reporte de pagos pendientes usa el mismo cálculo de mora que el resto de la app y el informe de desactivación incluye los arriendos que tuvo el inquilino.",
+  "version": "1.2.2",
+  "download_url": "https://github.com/william62185/Bmanager_updates/releases/download/1.2.2/BuildingManager-1.2.2.zip",
+  "url": "https://github.com/william62185/Bmanager_updates/releases/download/1.2.2/BuildingManager-1.2.2.zip",
+  "checksum": "sha256:c90c002d53bb721f86c464d0fc5a05b8899973a9f504981a2ef0e9e8f05e2062",
+  "size_mb": 46.1,
+  "release_date": "2026-12-11",
+  "release_notes": "Nuevo log de auditoría en Administración > Auditoría: registra pagos, gastos, inquilinos, contabilidad, usuarios, configuración e inicios de sesión, con el usuario que hizo cada cambio y los valores antes y después; se puede filtrar por fecha, módulo y texto, y exportar a CSV. Las operaciones de usuarios y configuración ahora quedan a nombre del usuario en sesión, y el historial de actividad muestra la acción y el detalle, con botón Volver. En Contabilidad, editar o eliminar un asiento de apertura ya no puede afectar un asiento manual con el mismo número (ni al revés), y la lista de asientos manuales tiene scroll horizontal. Las tarjetas de Acciones Rápidas del inicio se adaptan al tamaño de la ventana.",
   "min_version": "1.0.0",
   "critical": false,
   "changelog_url": "https://github.com/william62185/Bmanager_updates/blob/main/CHANGELOG.md"
